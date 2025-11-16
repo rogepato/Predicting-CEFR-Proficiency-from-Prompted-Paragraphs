@@ -1,2 +1,2 @@
 # Predicting-CEFR-Proficiency-from-Prompted-Paragraphs
-Predict your CEFR level from answering questions
+Predict your CEFR level by answering given questions
